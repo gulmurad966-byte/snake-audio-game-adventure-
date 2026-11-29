@@ -1,0 +1,12 @@
+.gradle/
+.kotlin/
+.cxx/
+*/build/
+app/build/
+artifacts/
+*.apk
+*.aab
+*.jks
+*.keystore
+*-signing.txt
+local.properties
